@@ -13,7 +13,6 @@ Se você for um homem trans, dê um toque na moderação para que possamos inclu
 Para comemorar a semana da mulher na tecnologia, em especial o dia da mulher, abordei o tema de desenvolvimento Android, apresentando um pouco da história e realizando um tutorial de exemplo com a criação de uma aplicação de 'cartão de aniversário'
 
 O Hangout está disponível [aqui](https://www.youtube.com/watch?v=X9BEF4dCiso) :video_camera:
-Emojis disponíveis [aqui](http://www.emoji-cheat-sheet.com/).
 
 :open_file_folder: materiais como slide, ícones e código de exemplo disponíveis [aqui](https://github.com/ThaisaMirely/event_materials-programming_for_women/tree/master/LadyTalks) :open_file_folder:
 
@@ -24,3 +23,5 @@ Emojis disponíveis [aqui](http://www.emoji-cheat-sheet.com/).
 
 
 Imagens disponíveis publicamente na página do [LadyTallk no Facebook](https://www.facebook.com/ladytalkstechnology/?fref=ts)
+
+Emojis disponíveis [aqui](http://www.emoji-cheat-sheet.com/).

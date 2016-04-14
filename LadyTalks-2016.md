@@ -14,7 +14,7 @@ Para comemorar a semana da mulher na tecnologia, em especial o dia da mulher, ab
 
 O Hangout está disponível [aqui](https://www.youtube.com/watch?v=X9BEF4dCiso) :video_camera:
 
-:open_file_folder: materiais como slide, ícones e código de exemplo disponíveis aqui :open_file_folder:
+:open_file_folder: materiais como slide, ícones e código de exemplo disponíveis [aqui](https://github.com/ThaisaMirely/event_materials-programming_for_women/tree/master/LadyTalks) :open_file_folder:
 
 
 ![banner01](https://github.com/ThaisaMirely/event_materials-programming_for_women/blob/master/generic_images/lady_talks.jpg)

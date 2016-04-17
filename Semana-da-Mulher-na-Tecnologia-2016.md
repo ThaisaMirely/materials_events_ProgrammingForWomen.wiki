@@ -6,7 +6,7 @@ As comunidades Women Who Code, Pylades e Women Makers foram responsáveis pelos 
 Minha participação ocorreu um dias 11 e 12 nos Workshops de App Inventor. O objetivo era apresentar uma forma mais simples de desenvolver uma aplicação Android apenas com conceitos lógicos e sem a dependência do ambiente nativo.
 Foi um evento bem interessante, pois dia 12 contamos com um público de 10 aos 18 anos. Um desafio ensinar a crianças a utilizar lógica para construção de aplicações. Foi bem gratificante e desafiador. =]
 
-Aqui alguns dos materiais utilizados, tanto apresentação para crianças e tutoriais do [Technovation Challenge](http://www.technovationchallenge.org/page/3/)
+[Aqui](https://github.com/ThaisaMirely/materials_events_ProgrammingForWomen/tree/master/WomanWeekInTechnology) alguns dos materiais utilizados, tanto apresentação para crianças e tutoriais do [Technovation Challenge](http://www.technovationchallenge.org/page/3/)
 
 A seguir algumas fotos do evento:
 

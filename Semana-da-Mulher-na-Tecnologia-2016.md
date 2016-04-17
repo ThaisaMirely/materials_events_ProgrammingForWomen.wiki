@@ -1,6 +1,6 @@
 #Semana da Mulher na Tecnologia 2016
 
-A [Semana da Mulher na Tecnologia](http://semanadamulhernatecnologia.com.br/), foi um evento lindo que ocorreu simultaneamente em algumas cidades do Brasil, para comemoração do dia internacional da mulher. O objetivo era empoderar mulheres, aproximando as mesmas a área de tecnologia e empreendimento. 
+A [Semana da Mulher na Tecnologia](http://semanadamulhernatecnologia.com.br/):dizzy:, foi um evento lindo que ocorreu simultaneamente em algumas cidades do Brasil, para comemoração do dia internacional da mulher. O objetivo era empoderar mulheres, aproximando as mesmas a área de tecnologia e empreendimento. 
 As comunidades Women Who Code, Pylades e Women Makers foram responsáveis pelos [eventos ocorridos em Recife](https://www.eventbrite.com.br/e/semana-da-mulher-na-tecnologia-recife-tickets-22067832481). 
 
 Minha participação ocorreu um dias 11 e 12 nos Workshops de App Inventor. O objetivo era apresentar uma forma mais simples de desenvolver uma aplicação Android apenas com conceitos lógicos e sem a dependência do ambiente nativo.

@@ -16,7 +16,7 @@ O Hangout está disponível [aqui](https://www.youtube.com/watch?v=X9BEF4dCiso) 
 
 :open_file_folder: materiais como slide, ícones e código de exemplo disponíveis [aqui](https://github.com/ThaisaMirely/event_materials-programming_for_women/tree/master/LadyTalks) :open_file_folder:
 
-
+A seguir alguns materiais de divulgação feitos por [LadyTalks](http://ladytalks.technology/)
 ![banner01](https://github.com/ThaisaMirely/event_materials-programming_for_women/blob/master/generic_images/lady_talks.jpg)
 
 ![banner](https://github.com/ThaisaMirely/event_materials-programming_for_women/blob/master/generic_images/lady_talk_banner.png)
